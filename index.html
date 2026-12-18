@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aether · Earth showcase</title>
+<style>
+  :root { color-scheme: dark; --bg:#0d0f12; --fg:#e8eaed; --dim:#9aa0a6; --line:#23272d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 16px 14px 40px; }
+  h1 { font-size: 1.35rem; margin: 6px 0 2px; letter-spacing: .01em; }
+  .sub { color: var(--dim); margin: 0 0 14px; font-size: .95rem; }
+  video { width: 100%; aspect-ratio: 16/9; background:#000; border-radius: 10px; display:block; }
+  .meta { color: var(--dim); font-size: .85rem; margin: 8px 2px 18px; }
+  ol { padding-left: 1.2rem; margin: 0 0 18px; }
+  li { margin: 4px 0; }
+  li b { font-weight: 600; }
+  .t { color: var(--dim); font-variant-numeric: tabular-nums; }
+  h2 { font-size: 1rem; margin: 22px 0 8px; color: var(--dim); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+  .older a { color: #8ab4f8; }
+  footer { border-top: 1px solid var(--line); margin-top: 26px; padding-top: 10px; color: var(--dim); font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Aether · Earth</h1>
+  <p class="sub">Milestone 1 of the four-elements engine: every ground surface can be dug, ripped out, raised or poured. Recorded in-engine, 60 fps, nothing pre-rendered.</p>
+
+  <video id="clip" controls playsinline preload="metadata" poster="clips/earth_v4.jpg">
+    <source src="clips/earth_v4.mp4" type="video/mp4">
+  </video>
+  <div class="meta" id="meta">Earth showcase, progress cut v4 (2026-12-18). 24 s, 60 fps, recorded in-engine. Blind critic score 3.8/10; work continues.</div>
+
+  <ol>
+    <li><span class="t">0:00</span> <b>Tunnel</b> bored straight through a sandstone cliff</li>
+    <li><span class="t">0:05</span> <b>Rip and hurl</b>: a boulder torn out of the meadow, lifted, thrown into the cliff, shattering</li>
+    <li><span class="t">0:10</span> <b>Raise</b>: a rock wall and two pillars pushed up out of the ground</li>
+    <li><span class="t">0:15</span> <b>Pour</b>: dry sand piling into a cone beside a wet mud slide</li>
+    <li><span class="t">0:19</span> <b>Barrage</b>: three boulders smashed through the wall</li>
+  </ol>
+
+  
+
+  <footer>Aether 0.1.0 · Godot 4.7 C# · Jolt · Vulkan compute</footer>
+</main>
+</body>
+</html>
